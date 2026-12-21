@@ -1,0 +1,1 @@
+"""Solver plugins for the Flip puzzle."""
